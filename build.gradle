@@ -33,12 +33,16 @@ dependencies {
 }
 
 processResources {
-	def version = project.version
-	inputs.property "version", version
+	def props = [
+        version              : project.version,
+        loader_version       : project.loader_version,
+        minecraft_future_version: project.minecraft_future_version
+    ]
+    inputs.properties props
 
-	filesMatching("fabric.mod.json") {
-		expand "version": version
-	}
+    filesMatching("fabric.mod.json") {
+        expand props
+    }
 }
 
 tasks.withType(JavaCompile).configureEach {
