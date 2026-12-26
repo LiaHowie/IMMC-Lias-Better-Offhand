@@ -44,3 +44,7 @@ Contributions are more than welcome! Please make this better! If you find anythi
 - [![v1.2.0](https://img.shields.io/badge/v1.2.0-grey?style=flat-square&logo=github)](https://github.com/LiaHowie/IMMC-Lias-Better-Offhand/releases/tag/1.2.0) Introduced config setting tooltips
 - [![v1.2.0](https://img.shields.io/badge/v1.2.0-grey?style=flat-square&logo=github)](https://github.com/LiaHowie/IMMC-Lias-Better-Offhand/releases/tag/1.2.0) Broadened version compatibility to both 26.1.* and 26.2.*
 
+---
+
+[![Hosted on Lia's Forgejo](https://drive.liahowie.net/public.php/dav/files/aqz4iCTsLjEsD4K/)](https://git.liahowie.net/Lia/IMMC-Lias-Better-Offhand)
+[Click Here!](https://git.liahowie.net/Lia/IMMC-Lias-Better-Offhand)
